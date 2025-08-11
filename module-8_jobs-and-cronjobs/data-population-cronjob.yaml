@@ -1,0 +1,24 @@
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+  name: data-population-cronjob
+spec:
+  schedule: "0 0 * * *" # daily at midnight
+  jobTemplate:
+    spec:
+      template:
+        spec:
+          containers:
+            - name: data-populator
+              image: springboot-k8s-app
+              imagePullPolicy: Never
+              volumeMounts:
+                - name: data-volume
+                  mountPath: /data
+          restartPolicy: Never
+          volumes:
+            - name: data-volume
+              persistentVolumeClaim:
+                claimName: job-data-pvc
+  successfulJobsHistoryLimit: 3
+  failedJobsHistoryLimit: 1

@@ -1,0 +1,20 @@
+apiVersion: batch/v1
+kind: Job
+metadata:
+  name: data-population-job
+spec:
+  template:
+    spec:
+      containers:
+        - name: data-populator
+          image: springboot-k8s-app
+          imagePullPolicy: Never
+          volumeMounts:
+            - name: data-volume
+              mountPath: /data
+      restartPolicy: Never
+      volumes:
+        - name: data-volume
+          persistentVolumeClaim:
+            claimName: job-data-pvc
+  backoffLimit: 3
