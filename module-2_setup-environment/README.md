@@ -1,6 +1,6 @@
-## 🛠️ Module 2: Set Up Local Dev Environment
+## Module 2: Set Up Local Dev Environment
 
-**🎯 Objective:**  
+**Objective:**  
 Install Docker Desktop, enable Kubernetes, and verify your local cluster is up and running.
 
 ---
@@ -12,8 +12,8 @@ Install Docker Desktop, enable Kubernetes, and verify your local cluster is up a
 | **Operating System**| macOS, Windows 10/11 Pro or Enterprise (with WSL 2), or Linux (alt. path)|
 | **Docker Desktop**  | Installed and running                                                   |
 
-📦 Download Docker Desktop:  
-👉 https://www.docker.com/products/docker-desktop
+Download Docker Desktop:  
+https://www.docker.com/products/docker-desktop
 
 ---
 
@@ -24,7 +24,7 @@ Install Docker Desktop, enable Kubernetes, and verify your local cluster is up a
    - macOS: Menu bar → **Preferences**  
    - Windows: Right-click Docker icon in system tray → **Settings**
 3. Click the **Kubernetes** tab
-4. ✅ Check: **Enable Kubernetes**
+4. Check: **Enable Kubernetes**
 5. Click **Apply & Restart**
 
 This will install a **single-node Kubernetes cluster** on your local machine.
@@ -49,7 +49,7 @@ kubectl cluster-info
 kubectl get nodes
 ````
 
-✅ Expected Output:
+Expected Output:
 
 * Node name: `docker-desktop`
 * Status: `Ready`
@@ -84,7 +84,7 @@ http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kube
 
 ---
 
-### ✅ Setup Checklist
+### Setup Checklist
 
 | Task                            | Status |
 | ------------------------------- | ------ |
@@ -96,5 +96,5 @@ http://localhost:8001/api/v1/namespaces/kubernetes-dashboard/services/https:kube
 
 ---
 
-> 🧠 You now have a local Kubernetes cluster running inside Docker Desktop — perfect for learning and testing deployments!
+> You now have a local Kubernetes cluster running inside Docker Desktop — perfect for learning and testing deployments!
 ---

@@ -1,4 +1,4 @@
-# 🚀 Kubernetes for Dummies: From Zero to Deployment
+# Kubernetes for Dummies: From Zero to Deployment
 
 Welcome to **Kubernetes for Dummies**, a hands-on, beginner-friendly course designed to take us from zero to deploying a production-style Spring Boot + MySQL application on a multi-node Kubernetes cluster.
 
@@ -6,13 +6,13 @@ Whether you're a developer like me, DevOps engineer, or simply curious about Kub
 
 ---
 
-## 🧠 Course Goal
+## Course Goal
 
 By the end of this course, we'll have a working deployment of a Kotlin-based Spring Boot app, backed by a MySQL database, running on a Kubernetes cluster with HTTPS access — and we'll **understand** every component we used to get there.
 
 ---
 
-## 📚 Course Outline
+## Course Outline
 
 ### **Module 1: Introduction to Kubernetes**
 **Objective:** Understand what Kubernetes is and why it matters.
@@ -71,7 +71,7 @@ By the end of this course, we'll have a working deployment of a Kotlin-based Spr
 
 ---
 
-## 🧪 By the End, You Will Be Able To:
+## By the End, You Will Be Able To:
 
 ✅ Understand Kubernetes terminology and core architecture  
 ✅ Deploy full-stack apps using YAML, Secrets, ConfigMaps, and PVC  
@@ -81,7 +81,7 @@ By the end of this course, we'll have a working deployment of a Kotlin-based Spr
 ✅ Automate tasks with Jobs and CronJobs
 
 ---
-## 📚 Project Modules
+## Project Modules
 
 Each module builds on the previous to give you hands-on Kubernetes skills.
 
@@ -98,4 +98,4 @@ Each module builds on the previous to give you hands-on Kubernetes skills.
 
 ---
 
-Happy coding! 🚀
+Happy coding!

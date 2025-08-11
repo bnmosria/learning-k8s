@@ -2,7 +2,7 @@
 
 ---
 
-### 🎯 Goal
+### Goal
 
 - Create a Spring Boot REST API (`/hello`) in Kotlin  
 - Build and Dockerize it with Gradle  
@@ -41,7 +41,7 @@ Project settings:
 
 #### 4.2 Add the `/hello` Controller
 
-📄 `src/main/kotlin/com/example/demo/HelloController.kt`
+`src/main/kotlin/com/example/demo/HelloController.kt`
 
 ```kotlin
 package com.example.demo
@@ -75,7 +75,7 @@ Look for the `.jar` file in `build/libs/`.
 
 #### 4.4 Create the Dockerfile
 
-📄 `Dockerfile`
+`Dockerfile`
 
 ```dockerfile
 FROM eclipse-temurin:21-jdk-alpine
@@ -94,7 +94,7 @@ Ensure Docker Desktop is running:
 docker build -t springboot-k8s-app .
 ```
 
-✅ Run it locally:
+Run it locally:
 
 ```bash
 docker run -p 8080:8080 springboot-k8s-app
@@ -116,11 +116,11 @@ docker tag springboot-k8s-app your-dockerhub-username/springboot-k8s-app
 docker push your-dockerhub-username/springboot-k8s-app
 ```
 
-📝 If using Docker Desktop Kubernetes, you can **skip this step**. It uses local images automatically.
+If using Docker Desktop Kubernetes, you can **skip this step**. It uses local images automatically.
 
 ---
 
-### 🚢 Part 2: Deploy to Kubernetes
+### Part 2: Deploy to Kubernetes
 
 #### 4.7 Confirm Docker Image
 
@@ -138,7 +138,7 @@ docker build -t springboot-k8s-app .
 
 #### 4.8 Create Kubernetes Deployment
 
-📄 `app-deployment.yaml`
+`app-deployment.yaml`
 
 ```yaml
 apiVersion: apps/v1
@@ -163,13 +163,13 @@ spec:
             - containerPort: 8080
 ```
 
-> 💡 `imagePullPolicy: Never` allows Kubernetes to use your **locally built Docker image**.
+> `imagePullPolicy: Never` allows Kubernetes to use your **locally built Docker image**.
 
 ---
 
 #### 4.9 Create Kubernetes Service
 
-📄 `app-service.yaml`
+`app-service.yaml`
 
 ```yaml
 apiVersion: v1
@@ -204,7 +204,7 @@ kubectl get services
 Visit:
 [http://localhost:30080/hello](http://localhost:30080/hello)
 
-✅ Expected response:
+Expected response:
 
 ```
 Hello from Kubernetes!
@@ -226,6 +226,6 @@ Hello from Kubernetes!
 
 ---
 
-🎉 Congrats! You’ve successfully deployed a Kotlin Spring Boot REST API in Kubernetes using a local Docker image.
+Congrats! You’ve successfully deployed a Kotlin Spring Boot REST API in Kubernetes using a local Docker image.
 
 ---

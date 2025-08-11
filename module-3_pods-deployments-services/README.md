@@ -1,6 +1,6 @@
-## 🚀 Module 3: Pods, Deployments, and Services
+## Module 3: Pods, Deployments, and Services
 
-**🎯 Objective:**  
+**Objective:**  
 Understand the core Kubernetes objects you'll use daily and deploy your first app using YAML.
 ---
 
@@ -11,7 +11,7 @@ A **Pod** is the smallest deployable unit in Kubernetes. It typically runs **one
 - Storage
 - IP address
 
-📄 **Example: `pod.yaml`**
+**Example: `pod.yaml`**
 
 ```yaml
 apiVersion: v1
@@ -26,7 +26,7 @@ spec:
         - containerPort: 80
 ````
 
-🛠️ Apply the pod:
+Apply the pod:
 
 ```bash
 kubectl apply -f pod.yaml
@@ -43,7 +43,7 @@ A **Deployment** ensures that a desired number of **Pod replicas** are running a
 * Rollbacks
 * Self-healing pods
 
-📄 **Example: `deployment.yaml`**
+**Example: `deployment.yaml`**
 
 ```yaml
 apiVersion: apps/v1
@@ -67,7 +67,7 @@ spec:
             - containerPort: 80
 ```
 
-🛠️ Apply the deployment:
+Apply the deployment:
 
 ```bash
 kubectl apply -f deployment.yaml
@@ -87,7 +87,7 @@ A **Service** exposes your Pods to the network — either internally or external
 | `NodePort`     | Opens a port on the node for external access (used with Docker Desktop) |
 | `LoadBalancer` | Used with cloud providers like AWS/GCP                                  |
 
-📄 **Example: `service.yaml` (NodePort)**
+**Example: `service.yaml` (NodePort)**
 
 ```yaml
 apiVersion: v1
@@ -104,14 +104,14 @@ spec:
       nodePort: 30080
 ```
 
-🛠️ Apply and test:
+Apply and test:
 
 ```bash
 kubectl apply -f service.yaml
 kubectl get services
 ```
 
-🌐 Open in browser:
+Open in browser:
 [http://localhost:30080](http://localhost:30080)
 
 ---
@@ -127,7 +127,7 @@ kubectl delete deployment nginx-deployment
 
 ---
 
-### ✅ What You Learned in This Module
+### What You Learned in This Module
 
 * The relationship between **Pods**, **Deployments**, and **Services**
 * How to write and apply basic Kubernetes **YAML** files

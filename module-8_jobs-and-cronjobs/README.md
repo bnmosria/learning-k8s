@@ -2,7 +2,7 @@
 
 ---
 
-### 🧠 What Are Jobs and CronJobs in Kubernetes?
+### What Are Jobs and CronJobs in Kubernetes?
 
 In Kubernetes:
 
@@ -13,7 +13,7 @@ Jobs and CronJobs **do not restart like Deployments**. They're ideal for backgro
 
 ---
 
-### 🎯 Goal
+### Goal
 
 We’ll:
 
@@ -24,7 +24,7 @@ We’ll:
 
 ---
 
-### 8.1 ✅ Add a Batch Job to Spring Boot
+### 8.1 Add a Batch Job to Spring Boot
 
 In your app, create the following Kotlin component:
 
@@ -100,7 +100,7 @@ kubectl apply -f module-5_add-mysql-to-cluster/mysql-service.yaml
 
 ---
 
-### 8.4 🧩 Deploy Spring Boot App Once (Used for Both Job and App)
+### 8.4 Deploy Spring Boot App Once (Used for Both Job and App)
 
 You **must deploy your app** so that the Job can use the image and environment:
 
@@ -147,7 +147,7 @@ kubectl apply -f app-deployment.yaml
 
 ---
 
-### 8.5 🧠 Create PVC for CSV Output
+### 8.5 Create PVC for CSV Output
 
 ```yaml
 # job-data-pvc.yaml
@@ -169,7 +169,7 @@ kubectl apply -f job-data-pvc.yaml
 
 ---
 
-### 8.6 📄 Define the Job YAML
+### 8.6 Define the Job YAML
 
 ```yaml
 # data-population-job.yaml
@@ -214,7 +214,7 @@ kubectl apply -f data-population-job.yaml
 
 ---
 
-### 8.7 ⏱ Optional: CronJob to Run Daily
+### 8.7 Optional: CronJob to Run Daily
 
 ```yaml
 # data-population-cronjob.yaml
@@ -263,7 +263,7 @@ kubectl apply -f data-population-cronjob.yaml
 
 ---
 
-### 8.8 🔍 View the Generated CSV
+### 8.8 View the Generated CSV
 
 Run a helper pod to access `/data/output.csv`:
 
@@ -295,7 +295,7 @@ cat /data/output.csv
 
 ---
 
-### ✅ Summary
+### Summary
 
 In this module, you:
 
@@ -305,4 +305,4 @@ In this module, you:
 ✔ Connected securely to MySQL
 ✔ Learned to run and inspect Jobs on Kubernetes
 
-> 🎉 Now your cluster supports **automated background tasks** like a real production system.
+> Now your cluster supports **automated background tasks** like a real production system.

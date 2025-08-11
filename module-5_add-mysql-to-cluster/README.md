@@ -2,7 +2,7 @@
 
 ---
 
-### 🎯 Goal
+### Goal
 
 - Deploy MySQL in Kubernetes with persistent storage  
 - Connect the Spring Boot Kotlin app to MySQL  
@@ -10,7 +10,7 @@
 
 ---
 
-### 🔧 5.1 Update the Spring Boot App
+### 5.1 Update the Spring Boot App
 
 #### Update `build.gradle.kts`
 
@@ -23,7 +23,7 @@ implementation("com.mysql:mysql-connector-j")
 
 #### Add Entity, Repository, Controller
 
-📄 `DemoEntity.kt`
+`DemoEntity.kt`
 
 ```kotlin
 package com.example.demo
@@ -39,7 +39,7 @@ data class DemoEntity(
 ) : Serializable
 ```
 
-📄 `DemoRepository.kt`
+`DemoRepository.kt`
 
 ```kotlin
 package com.example.demo
@@ -49,7 +49,7 @@ import org.springframework.data.jpa.repository.JpaRepository
 interface DemoRepository : JpaRepository<DemoEntity, Long>
 ```
 
-📄 `HelloController.kt`
+`HelloController.kt`
 
 ```kotlin
 package com.example.demo
@@ -79,9 +79,9 @@ class HelloController(private val repo: DemoRepository) {
 
 ---
 
-### 🧾 5.2 Use `application.yml` for Configuration
+### 5.2 Use `application.yml` for Configuration
 
-📄 `src/main/resources/application.yml`
+`src/main/resources/application.yml`
 
 ```yaml
 spring:
@@ -101,7 +101,7 @@ spring:
 
 #### Secret for Credentials
 
-📄 `mysql-secret.yaml`
+`mysql-secret.yaml`
 
 ```yaml
 apiVersion: v1
@@ -116,7 +116,7 @@ stringData:
 
 #### Persistent Volume Claim
 
-📄 `mysql-pvc.yaml`
+`mysql-pvc.yaml`
 
 ```yaml
 apiVersion: v1
@@ -133,7 +133,7 @@ spec:
 
 #### MySQL Deployment
 
-📄 `mysql-deployment.yaml`
+`mysql-deployment.yaml`
 
 ```yaml
 apiVersion: apps/v1
@@ -174,7 +174,7 @@ spec:
 
 #### MySQL Service
 
-📄 `mysql-service.yaml`
+`mysql-service.yaml`
 
 ```yaml
 apiVersion: v1
@@ -191,9 +191,9 @@ spec:
 
 ---
 
-### 🚀 5.4 Update Spring Boot Deployment
+### 5.4 Update Spring Boot Deployment
 
-📄 `app-deployment.yaml`
+`app-deployment.yaml`
 
 ```yaml
 apiVersion: apps/v1
@@ -246,9 +246,9 @@ spec:
 
 ---
 
-### 📦 5.5 Create ConfigMap for Non-Sensitive Data
+### 5.5 Create ConfigMap for Non-Sensitive Data
 
-📄 `mysql-configmap.yaml`
+`mysql-configmap.yaml`
 
 ```yaml
 apiVersion: v1
@@ -263,7 +263,7 @@ data:
 
 ---
 
-### ⚙️ 5.6 Apply All Resources
+### 5.6 Apply All Resources
 
 ```bash
 kubectl apply -f mysql-secret.yaml
@@ -277,7 +277,7 @@ kubectl apply -f app-service.yaml
 
 ---
 
-### 🧪 5.7 Test the Setup
+### 5.7 Test the Setup
 
 Open your browser and visit:
 
@@ -304,7 +304,7 @@ DB_PASS=rootpass
 
 ---
 
-🎉 Success! You now have a working MySQL instance running inside Kubernetes and a Kotlin Spring Boot app connecting to it using clean, secure configuration via Secrets and ConfigMaps.
+Success! You now have a working MySQL instance running inside Kubernetes and a Kotlin Spring Boot app connecting to it using clean, secure configuration via Secrets and ConfigMaps.
 
 ---
 
